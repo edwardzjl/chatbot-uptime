@@ -4,21 +4,22 @@
     "url": "https://chatbot.agi.zjuici.com",
     "icon": "https://icons.duckduckgo.com/ip3/chatbot.agi.zjuici.com.ico",
     "slug": "chatbot",
-    "status": "down",
+    "status": "up",
     "uptime": "99.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.83%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.37%",
     "time": 1039,
-    "timeDay": 926,
-    "timeWeek": 932,
-    "timeMonth": 882,
+    "timeDay": 939,
+    "timeWeek": 935,
+    "timeMonth": 884,
     "timeYear": 1051,
     "dailyMinutesDown": {
       "2026-03-09": 706,
       "2026-03-08": 1440,
-      "2026-03-07": 1151
+      "2026-03-07": 1151,
+      "2026-12-31": 2
     }
   }
 ]
