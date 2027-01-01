@@ -6,20 +6,19 @@
     "slug": "chatbot",
     "status": "up",
     "uptime": "99.57%",
-    "uptimeDay": "99.83%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.37%",
     "time": 1039,
-    "timeDay": 939,
-    "timeWeek": 935,
+    "timeDay": 874,
+    "timeWeek": 946,
     "timeMonth": 884,
     "timeYear": 1051,
     "dailyMinutesDown": {
       "2026-03-09": 706,
       "2026-03-08": 1440,
-      "2026-03-07": 1151,
-      "2026-12-31": 2
+      "2026-03-07": 1151
     }
   }
 ]
